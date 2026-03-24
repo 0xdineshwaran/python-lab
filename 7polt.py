@@ -1,0 +1,17 @@
+import numpy as np 
+import matplotlib.pyplot as plt 
+x=np.linspace(0,10,100) 
+plt.subplot(1, 2, 1) 
+plt.title('Line Plot') 
+plt.xlabel('x') 
+plt.ylabel('y') 
+plt.plot(x,np.sin(x),'-g',label='sin(x)') 
+plt.plot(x,np.cos(x),'+b',label='cos(x)') 
+plt.axis('equal') 
+plt.legend() 
+plt.subplot(1, 2, 2) 
+plt.title('Scatter Plot') 
+x=np.random.randn(200) 
+y=np.random.randn(200) 
+plt.scatter(x,y) 
+plt.show() 

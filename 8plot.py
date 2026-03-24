@@ -1,0 +1,17 @@
+import numpy as np 
+import matplotlib.pyplot as plt 
+x=np.random.randn(1000) 
+plt.subplot(2,2,1) 
+plt.title('hist plot') 
+plt.hist(x) 
+x=np.random.normal(size=50000) 
+y=x*3+np.random.normal(size=50000) 
+plt.subplot(2,2,2) 
+plt.title('hist2d plot') 
+plt.hist2d(x,y,bins=50,cmap='Reds') 
+plt.colorbar(label='counts in bin') 
+plt.subplot(2,2,3) 
+plt.title('hex plot') 
+plt.hexbin(x,y,gridsize=30,cmap='Blues') 
+plt.colorbar(label='counts in bin') 
+plt.show()

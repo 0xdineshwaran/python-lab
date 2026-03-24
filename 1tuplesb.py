@@ -1,0 +1,52 @@
+thistuple=("apple","banana","cherry") 
+print(thistuple) 
+print() 
+print(len(thistuple)) 
+print() 
+thistuple=("apple",) 
+print(type(thistuple)) 
+print() 
+thistuple=(1,3,7,8,7,5,4,6,8,5) 
+print(thistuple) 
+print() 
+print("Count of 5:",thistuple.count(5)) 
+print("Index of 8:",thistuple.index(8)) 
+print() 
+thistuple=("apple","banana","cherry") 
+if "apple" in thistuple: 
+    print("Yes, apple is in the fruits tuple")     
+
+else: 
+    print("No") 
+print() 
+x=("apple","banana","cherry") 
+print(x) 
+y=list(x) 
+y[1]="kiwi" 
+x=tuple(y) 
+print(x) 
+print() 
+print(thistuple) 
+y=list(thistuple) 
+y.append("orange") 
+thistuple=tuple(y) 
+print(thistuple) 
+print() 
+thistuple=("apple","banana","cherry") 
+print(thistuple) 
+y=("orange",) 
+thistuple+=y 
+print(thistuple) 
+print() 
+thistuple=("apple","banana","cherry") 
+for x in thistuple: 
+    print(x) 
+print() 
+tuple1=("a","b","c") 
+print(tuple1) 
+tuple2=(1,2,3) 
+print(tuple2) 
+tuple3=tuple1+tuple2
+print(tuple3) 
+
+
